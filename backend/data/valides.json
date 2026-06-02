@@ -1,0 +1,2658 @@
+[
+  {
+    "code": "AAD004",
+    "numero": "LIHGFR0",
+    "nom": "Diallo",
+    "prenom": "Nourou",
+    "date_naissance": "02/01/2012",
+    "classe": "6emA",
+    "matieres": [
+      {
+        "Matiere": "Math",
+        "Examen": 10.0,
+        "Note_devoir": [
+          "14",
+          "15"
+        ],
+        "Moyenne": 11.5
+      },
+      {
+        "Matiere": "Francais",
+        "Examen": 13.0,
+        "Note_devoir": [
+          "12",
+          "13"
+        ],
+        "Moyenne": 12.833333333333334
+      },
+      {
+        "Matiere": "Anglais",
+        "Examen": 17.0,
+        "Note_devoir": [
+          "15",
+          "16"
+        ],
+        "Moyenne": 16.5
+      },
+      {
+        "Matiere": "PC",
+        "Examen": 7.0,
+        "Note_devoir": [
+          "14",
+          "13"
+        ],
+        "Moyenne": 9.166666666666666
+      },
+      {
+        "Matiere": "SVT",
+        "Examen": 10.0,
+        "Note_devoir": [
+          "15",
+          "19"
+        ],
+        "Moyenne": 12.333333333333334
+      },
+      {
+        "Matiere": "HG",
+        "Examen": 15.0,
+        "Note_devoir": [
+          "13",
+          "12"
+        ],
+        "Moyenne": 14.166666666666666
+      }
+    ],
+    "moyenne_generale": 12.75
+  },
+  {
+    "code": "AAD005",
+    "numero": "44DSW78",
+    "nom": "Ndiaye",
+    "prenom": "Sidy",
+    "date_naissance": "19/01/2005",
+    "classe": "4emB",
+    "matieres": [
+      {
+        "Matiere": "PC",
+        "Examen": 10.0,
+        "Note_devoir": [
+          "7",
+          "10",
+          "9"
+        ],
+        "Moyenne": 9.555555555555555
+      },
+      {
+        "Matiere": "Math",
+        "Examen": 10.0,
+        "Note_devoir": [
+          "11",
+          "10",
+          "12"
+        ],
+        "Moyenne": 10.333333333333334
+      },
+      {
+        "Matiere": "Francais",
+        "Examen": 15.0,
+        "Note_devoir": [
+          "14"
+        ],
+        "Moyenne": 14.666666666666666
+      },
+      {
+        "Matiere": "Anglais",
+        "Examen": 14.0,
+        "Note_devoir": [
+          "14"
+        ],
+        "Moyenne": 14.0
+      },
+      {
+        "Matiere": "SVT",
+        "Examen": 10.0,
+        "Note_devoir": [
+          "14",
+          "12",
+          "10"
+        ],
+        "Moyenne": 10.666666666666666
+      },
+      {
+        "Matiere": "HG",
+        "Examen": 14.0,
+        "Note_devoir": [
+          "14"
+        ],
+        "Moyenne": 14.0
+      }
+    ],
+    "moyenne_generale": 12.2
+  },
+  {
+    "code": "AAD005",
+    "numero": "23YLTXT",
+    "nom": "Baal",
+    "prenom": "Thierno",
+    "date_naissance": "22/01/2006",
+    "classe": "3emA",
+    "matieres": [
+      {
+        "Matiere": "PC",
+        "Examen": 13.0,
+        "Note_devoir": [
+          "13",
+          "11"
+        ],
+        "Moyenne": 12.666666666666666
+      },
+      {
+        "Matiere": "Math",
+        "Examen": 8.0,
+        "Note_devoir": [
+          "12",
+          "14",
+          "15"
+        ],
+        "Moyenne": 9.888888888888888
+      },
+      {
+        "Matiere": "Francais",
+        "Examen": 11.0,
+        "Note_devoir": [
+          "11"
+        ],
+        "Moyenne": 11.0
+      },
+      {
+        "Matiere": "Anglais",
+        "Examen": 14.0,
+        "Note_devoir": [
+          "12"
+        ],
+        "Moyenne": 13.333333333333334
+      },
+      {
+        "Matiere": "SVT",
+        "Examen": 10.0,
+        "Note_devoir": [
+          "12",
+          "12",
+          "10"
+        ],
+        "Moyenne": 10.444444444444445
+      },
+      {
+        "Matiere": "HG",
+        "Examen": 10.0,
+        "Note_devoir": [
+          "8"
+        ],
+        "Moyenne": 9.333333333333334
+      }
+    ],
+    "moyenne_generale": 11.11
+  },
+  {
+    "code": "AAD005",
+    "numero": "48DKG8T",
+    "nom": "Baal",
+    "prenom": "Boubou",
+    "date_naissance": "26/04/2003",
+    "classe": "4emB",
+    "matieres": [
+      {
+        "Matiere": "PC",
+        "Examen": 11.0,
+        "Note_devoir": [
+          "17",
+          "11",
+          "8"
+        ],
+        "Moyenne": 11.333333333333334
+      },
+      {
+        "Matiere": "Math",
+        "Examen": 15.0,
+        "Note_devoir": [
+          "12",
+          "10",
+          "11"
+        ],
+        "Moyenne": 13.666666666666666
+      },
+      {
+        "Matiere": "Francais",
+        "Examen": 16.0,
+        "Note_devoir": [
+          "12"
+        ],
+        "Moyenne": 14.666666666666666
+      },
+      {
+        "Matiere": "Anglais",
+        "Examen": 12.0,
+        "Note_devoir": [
+          "12"
+        ],
+        "Moyenne": 12.0
+      },
+      {
+        "Matiere": "SVT",
+        "Examen": 14.0,
+        "Note_devoir": [
+          "13",
+          "15",
+          "11"
+        ],
+        "Moyenne": 13.666666666666666
+      },
+      {
+        "Matiere": "HG",
+        "Examen": 17.0,
+        "Note_devoir": [
+          "12"
+        ],
+        "Moyenne": 15.333333333333334
+      }
+    ],
+    "moyenne_generale": 13.44
+  },
+  {
+    "code": "AAD005",
+    "numero": "Q7XVP6G",
+    "nom": "Seck",
+    "prenom": "Bineta",
+    "date_naissance": "12/02/2005",
+    "classe": "3emA",
+    "matieres": [
+      {
+        "Matiere": "PC",
+        "Examen": 16.0,
+        "Note_devoir": [
+          "14",
+          "8"
+        ],
+        "Moyenne": 14.333333333333334
+      },
+      {
+        "Matiere": "Math",
+        "Examen": 12.0,
+        "Note_devoir": [
+          "12",
+          "16",
+          "11"
+        ],
+        "Moyenne": 12.333333333333334
+      },
+      {
+        "Matiere": "Francais",
+        "Examen": 16.0,
+        "Note_devoir": [
+          "13"
+        ],
+        "Moyenne": 15.0
+      },
+      {
+        "Matiere": "Anglais",
+        "Examen": 10.0,
+        "Note_devoir": [
+          "10"
+        ],
+        "Moyenne": 10.0
+      },
+      {
+        "Matiere": "SVT",
+        "Examen": 8.0,
+        "Note_devoir": [
+          "13",
+          "13",
+          "12"
+        ],
+        "Moyenne": 9.555555555555555
+      },
+      {
+        "Matiere": "HG",
+        "Examen": 9.0,
+        "Note_devoir": [
+          "10"
+        ],
+        "Moyenne": 9.333333333333334
+      }
+    ],
+    "moyenne_generale": 11.76
+  },
+  {
+    "code": "AAD005",
+    "numero": "M67KQV7",
+    "nom": "Correa",
+    "prenom": "Albert",
+    "date_naissance": "26/12/2003",
+    "classe": "6emA",
+    "matieres": [
+      {
+        "Matiere": "PC",
+        "Examen": 10.0,
+        "Note_devoir": [
+          "11",
+          "10",
+          "9"
+        ],
+        "Moyenne": 10.0
+      },
+      {
+        "Matiere": "Math",
+        "Examen": 10.0,
+        "Note_devoir": [
+          "11",
+          "10",
+          "12"
+        ],
+        "Moyenne": 10.333333333333334
+      },
+      {
+        "Matiere": "Francais",
+        "Examen": 9.0,
+        "Note_devoir": [
+          "10"
+        ],
+        "Moyenne": 9.333333333333334
+      },
+      {
+        "Matiere": "Anglais",
+        "Examen": 111.0,
+        "Note_devoir": [
+          "12"
+        ],
+        "Moyenne": 78.0
+      },
+      {
+        "Matiere": "SVT",
+        "Examen": 12.0,
+        "Note_devoir": [
+          "10",
+          "12",
+          "8"
+        ],
+        "Moyenne": 11.333333333333334
+      },
+      {
+        "Matiere": "HG",
+        "Examen": 13.0,
+        "Note_devoir": [
+          "11"
+        ],
+        "Moyenne": 12.333333333333334
+      }
+    ],
+    "moyenne_generale": 21.89
+  },
+  {
+    "code": "ABN018",
+    "numero": "LSNP1OC",
+    "nom": "Moosky",
+    "prenom": "Faye",
+    "date_naissance": "23/04/1988",
+    "classe": "4emC",
+    "matieres": [
+      {
+        "Matiere": "rançais",
+        "Examen": 15.0,
+        "Note_devoir": [
+          "10",
+          "07"
+        ],
+        "Moyenne": 12.833333333333334
+      },
+      {
+        "Matiere": "Anglais",
+        "Examen": 13.0,
+        "Note_devoir": [
+          "01",
+          "18"
+        ],
+        "Moyenne": 11.833333333333334
+      },
+      {
+        "Matiere": "SVT",
+        "Examen": 14.0,
+        "Note_devoir": [
+          "10",
+          "11"
+        ],
+        "Moyenne": 12.833333333333334
+      },
+      {
+        "Matiere": "HG",
+        "Examen": 14.0,
+        "Note_devoir": [
+          "16",
+          "17"
+        ],
+        "Moyenne": 14.833333333333334
+      },
+      {
+        "Matiere": "Science_Physique",
+        "Examen": 12.0,
+        "Note_devoir": [
+          "18",
+          "12"
+        ],
+        "Moyenne": 13.0
+      },
+      {
+        "Matiere": "Math",
+        "Examen": 11.0,
+        "Note_devoir": [
+          "15",
+          "17"
+        ],
+        "Moyenne": 12.666666666666666
+      }
+    ],
+    "moyenne_generale": 13.0
+  },
+  {
+    "code": "ABN018",
+    "numero": "PONAAM0",
+    "nom": "Mayoro",
+    "prenom": "Diop",
+    "date_naissance": "14/05/2002",
+    "classe": "6emB",
+    "matieres": [
+      {
+        "Matiere": "Français",
+        "Examen": 17.0,
+        "Note_devoir": [
+          "12",
+          "08"
+        ],
+        "Moyenne": 14.666666666666666
+      },
+      {
+        "Matiere": "Anglais",
+        "Examen": 17.0,
+        "Note_devoir": [
+          "15",
+          "19"
+        ],
+        "Moyenne": 17.0
+      },
+      {
+        "Matiere": "SVT",
+        "Examen": 17.0,
+        "Note_devoir": [
+          "18",
+          "16"
+        ],
+        "Moyenne": 17.0
+      },
+      {
+        "Matiere": "HG",
+        "Examen": 17.0,
+        "Note_devoir": [
+          "18",
+          "13"
+        ],
+        "Moyenne": 16.5
+      },
+      {
+        "Matiere": "Science_Physique",
+        "Examen": 12.0,
+        "Note_devoir": [
+          "13",
+          "13"
+        ],
+        "Moyenne": 12.333333333333334
+      },
+      {
+        "Matiere": "Math",
+        "Examen": 15.0,
+        "Note_devoir": [
+          "15",
+          "14"
+        ],
+        "Moyenne": 14.833333333333334
+      }
+    ],
+    "moyenne_generale": 15.39
+  },
+  {
+    "code": "ABN018",
+    "numero": "83WERRE",
+    "nom": "Wesh",
+    "prenom": "Morey",
+    "date_naissance": "25/11/2004",
+    "classe": "3emD",
+    "matieres": [
+      {
+        "Matiere": "Français",
+        "Examen": 15.0,
+        "Note_devoir": [
+          "16",
+          "08"
+        ],
+        "Moyenne": 14.0
+      },
+      {
+        "Matiere": "Anglais",
+        "Examen": 17.0,
+        "Note_devoir": [
+          "19",
+          "19"
+        ],
+        "Moyenne": 17.666666666666668
+      },
+      {
+        "Matiere": "SVT",
+        "Examen": 7.0,
+        "Note_devoir": [
+          "12",
+          "14"
+        ],
+        "Moyenne": 9.0
+      },
+      {
+        "Matiere": "HG",
+        "Examen": 17.0,
+        "Note_devoir": [
+          "18",
+          "13"
+        ],
+        "Moyenne": 16.5
+      },
+      {
+        "Matiere": "Science_Physique",
+        "Examen": 2.0,
+        "Note_devoir": [
+          "00",
+          "03"
+        ],
+        "Moyenne": 1.8333333333333333
+      },
+      {
+        "Matiere": "Math",
+        "Examen": 13.0,
+        "Note_devoir": [
+          "06",
+          "17"
+        ],
+        "Moyenne": 12.5
+      }
+    ],
+    "moyenne_generale": 11.92
+  },
+  {
+    "code": "AFD006",
+    "numero": "2022HEC",
+    "nom": "SYLLA",
+    "prenom": "Gallas",
+    "date_naissance": "02/03/2000",
+    "classe": "6emA",
+    "matieres": [
+      {
+        "Matiere": "Math",
+        "Examen": 19.0,
+        "Note_devoir": [
+          "09",
+          "15"
+        ],
+        "Moyenne": 16.666666666666668
+      },
+      {
+        "Matiere": "Français",
+        "Examen": 13.0,
+        "Note_devoir": [
+          "10",
+          "12"
+        ],
+        "Moyenne": 12.333333333333334
+      },
+      {
+        "Matiere": "Anglais",
+        "Examen": 19.0,
+        "Note_devoir": [
+          "18",
+          "14"
+        ],
+        "Moyenne": 18.0
+      },
+      {
+        "Matiere": "PC",
+        "Examen": 12.0,
+        "Note_devoir": [
+          "09",
+          "10"
+        ],
+        "Moyenne": 11.166666666666666
+      },
+      {
+        "Matiere": "SVT",
+        "Examen": 16.0,
+        "Note_devoir": [
+          "03",
+          "11"
+        ],
+        "Moyenne": 13.0
+      },
+      {
+        "Matiere": "HG",
+        "Examen": 14.0,
+        "Note_devoir": [
+          "12"
+        ],
+        "Moyenne": 13.333333333333334
+      }
+    ],
+    "moyenne_generale": 14.08
+  },
+  {
+    "code": "AFD006",
+    "numero": "2014TGR",
+    "nom": "MENDY",
+    "prenom": "Marcelin",
+    "date_naissance": "12/11/1992",
+    "classe": "6emA",
+    "matieres": [
+      {
+        "Matiere": "Math",
+        "Examen": 5.0,
+        "Note_devoir": [
+          "04",
+          "03"
+        ],
+        "Moyenne": 4.5
+      },
+      {
+        "Matiere": "Francais",
+        "Examen": 14.0,
+        "Note_devoir": [
+          "15",
+          "16"
+        ],
+        "Moyenne": 14.5
+      },
+      {
+        "Matiere": "Anglais",
+        "Examen": 17.0,
+        "Note_devoir": [
+          "15",
+          "16"
+        ],
+        "Moyenne": 16.5
+      },
+      {
+        "Matiere": "PC",
+        "Examen": 7.0,
+        "Note_devoir": [
+          "04",
+          "03"
+        ],
+        "Moyenne": 5.833333333333333
+      },
+      {
+        "Matiere": "SVT",
+        "Examen": 10.0,
+        "Note_devoir": [
+          "12",
+          "09"
+        ],
+        "Moyenne": 10.166666666666666
+      },
+      {
+        "Matiere": "HG",
+        "Examen": 17.0,
+        "Note_devoir": [
+          "16",
+          "15"
+        ],
+        "Moyenne": 16.5
+      }
+    ],
+    "moyenne_generale": 11.33
+  },
+  {
+    "code": "AFD006",
+    "numero": "2019R3M",
+    "nom": "MOHAMED",
+    "prenom": "Ben Omar",
+    "date_naissance": "30/03/1999",
+    "classe": "3emC",
+    "matieres": [
+      {
+        "Matiere": "Math",
+        "Examen": 19.0,
+        "Note_devoir": [
+          "12",
+          "16",
+          "18"
+        ],
+        "Moyenne": 17.77777777777778
+      },
+      {
+        "Matiere": "Françcais",
+        "Examen": 17.0,
+        "Note_devoir": [
+          "15"
+        ],
+        "Moyenne": 16.333333333333332
+      },
+      {
+        "Matiere": "Anglais",
+        "Examen": 9.0,
+        "Note_devoir": [
+          "10",
+          "11"
+        ],
+        "Moyenne": 9.5
+      },
+      {
+        "Matiere": "PC",
+        "Examen": 17.0,
+        "Note_devoir": [
+          "15",
+          "17",
+          "13"
+        ],
+        "Moyenne": 16.333333333333332
+      },
+      {
+        "Matiere": "SVT",
+        "Examen": 14.0,
+        "Note_devoir": [
+          "16",
+          "16"
+        ],
+        "Moyenne": 14.666666666666666
+      },
+      {
+        "Matiere": "HG",
+        "Examen": 17.0,
+        "Note_devoir": [
+          "15"
+        ],
+        "Moyenne": 16.333333333333332
+      }
+    ],
+    "moyenne_generale": 15.16
+  },
+  {
+    "code": "AKH014",
+    "numero": "2020UT6",
+    "nom": "SIHARAJ",
+    "prenom": "SORPHAKA",
+    "date_naissance": "11/09/2002",
+    "classe": "6emB",
+    "matieres": [
+      {
+        "Matiere": "Math",
+        "Examen": 15.0,
+        "Note_devoir": [
+          "14",
+          "12"
+        ],
+        "Moyenne": 14.333333333333334
+      },
+      {
+        "Matiere": "Francais",
+        "Examen": 14.0,
+        "Note_devoir": [
+          "18",
+          "06"
+        ],
+        "Moyenne": 13.333333333333334
+      },
+      {
+        "Matiere": "Anglais",
+        "Examen": 12.0,
+        "Note_devoir": [
+          "15",
+          "12"
+        ],
+        "Moyenne": 12.5
+      },
+      {
+        "Matiere": "PC",
+        "Examen": 7.0,
+        "Note_devoir": [
+          "18",
+          "13"
+        ],
+        "Moyenne": 9.833333333333334
+      },
+      {
+        "Matiere": "SVT",
+        "Examen": 12.0,
+        "Note_devoir": [
+          "11",
+          "19"
+        ],
+        "Moyenne": 13.0
+      },
+      {
+        "Matiere": "HG",
+        "Examen": 12.0,
+        "Note_devoir": [
+          "13",
+          "15"
+        ],
+        "Moyenne": 12.666666666666666
+      }
+    ],
+    "moyenne_generale": 12.61
+  },
+  {
+    "code": "AKH014",
+    "numero": "2021IJ3",
+    "nom": "LEFRANC",
+    "prenom": "LYDIE",
+    "date_naissance": "04/06/2001",
+    "classe": "4emB",
+    "matieres": [
+      {
+        "Matiere": "Math",
+        "Examen": 5.0,
+        "Note_devoir": [
+          "04",
+          "03"
+        ],
+        "Moyenne": 4.5
+      },
+      {
+        "Matiere": "Francais",
+        "Examen": 14.0,
+        "Note_devoir": [
+          "15",
+          "16"
+        ],
+        "Moyenne": 14.5
+      },
+      {
+        "Matiere": "Anglais",
+        "Examen": 17.0,
+        "Note_devoir": [
+          "15",
+          "16"
+        ],
+        "Moyenne": 16.5
+      },
+      {
+        "Matiere": "PC",
+        "Examen": 7.0,
+        "Note_devoir": [
+          "04",
+          "03"
+        ],
+        "Moyenne": 5.833333333333333
+      },
+      {
+        "Matiere": "SVT",
+        "Examen": 10.0,
+        "Note_devoir": [
+          "12",
+          "09"
+        ],
+        "Moyenne": 10.166666666666666
+      },
+      {
+        "Matiere": "HG",
+        "Examen": 17.0,
+        "Note_devoir": [
+          "16",
+          "15"
+        ],
+        "Moyenne": 16.5
+      }
+    ],
+    "moyenne_generale": 11.33
+  },
+  {
+    "code": "AKH014",
+    "numero": "20L6TRA",
+    "nom": "MIMOUNI",
+    "prenom": "MIMOUNI",
+    "date_naissance": "12/07/1997",
+    "classe": "6emA",
+    "matieres": [
+      {
+        "Matiere": "Math",
+        "Examen": 5.0,
+        "Note_devoir": [
+          "04",
+          "03"
+        ],
+        "Moyenne": 4.5
+      },
+      {
+        "Matiere": "Francais",
+        "Examen": 14.0,
+        "Note_devoir": [
+          "15",
+          "16"
+        ],
+        "Moyenne": 14.5
+      },
+      {
+        "Matiere": "Anglais",
+        "Examen": 17.0,
+        "Note_devoir": [
+          "15",
+          "16"
+        ],
+        "Moyenne": 16.5
+      },
+      {
+        "Matiere": "PC",
+        "Examen": 7.0,
+        "Note_devoir": [
+          "04",
+          "03"
+        ],
+        "Moyenne": 5.833333333333333
+      },
+      {
+        "Matiere": "SVT",
+        "Examen": 10.0,
+        "Note_devoir": [
+          "12",
+          "09"
+        ],
+        "Moyenne": 10.166666666666666
+      },
+      {
+        "Matiere": "HG",
+        "Examen": 17.0,
+        "Note_devoir": [
+          "16",
+          "15"
+        ],
+        "Moyenne": 16.5
+      }
+    ],
+    "moyenne_generale": 11.33
+  },
+  {
+    "code": "AKH014",
+    "numero": "54FR342",
+    "nom": "Kamou",
+    "prenom": "LAYE",
+    "date_naissance": "04/03/2020",
+    "classe": "5emC",
+    "matieres": [
+      {
+        "Matiere": "Math",
+        "Examen": 5.0,
+        "Note_devoir": [
+          "04",
+          "03"
+        ],
+        "Moyenne": 4.5
+      },
+      {
+        "Matiere": "Francais",
+        "Examen": 14.0,
+        "Note_devoir": [
+          "15",
+          "16"
+        ],
+        "Moyenne": 14.5
+      },
+      {
+        "Matiere": "Anglais",
+        "Examen": 17.0,
+        "Note_devoir": [
+          "15",
+          "16"
+        ],
+        "Moyenne": 16.5
+      },
+      {
+        "Matiere": "PC",
+        "Examen": 7.0,
+        "Note_devoir": [
+          "04",
+          "03"
+        ],
+        "Moyenne": 5.833333333333333
+      },
+      {
+        "Matiere": "SVT",
+        "Examen": 10.0,
+        "Note_devoir": [
+          "12",
+          "09"
+        ],
+        "Moyenne": 10.166666666666666
+      },
+      {
+        "Matiere": "HG",
+        "Examen": 17.0,
+        "Note_devoir": [
+          "16",
+          "15"
+        ],
+        "Moyenne": 16.5
+      }
+    ],
+    "moyenne_generale": 11.33
+  },
+  {
+    "code": "AKH014",
+    "numero": "8987BHT",
+    "nom": "MBAYE",
+    "prenom": "IBOU",
+    "date_naissance": "03/01/2000",
+    "classe": "3emD",
+    "matieres": [
+      {
+        "Matiere": "SVT",
+        "Examen": 19.0,
+        "Note_devoir": [
+          "12",
+          "20"
+        ],
+        "Moyenne": 18.0
+      },
+      {
+        "Matiere": "PC",
+        "Examen": 19.0,
+        "Note_devoir": [
+          "13",
+          "16"
+        ],
+        "Moyenne": 17.5
+      },
+      {
+        "Matiere": "Francais",
+        "Examen": 12.0,
+        "Note_devoir": [
+          "24",
+          "15"
+        ],
+        "Moyenne": 14.5
+      },
+      {
+        "Matiere": "SVT",
+        "Examen": 16.0,
+        "Note_devoir": [
+          "12",
+          "18"
+        ],
+        "Moyenne": 15.666666666666666
+      },
+      {
+        "Matiere": "Anglais",
+        "Examen": 11.0,
+        "Note_devoir": [
+          "17",
+          "19"
+        ],
+        "Moyenne": 13.333333333333334
+      },
+      {
+        "Matiere": "HG",
+        "Examen": 2.0,
+        "Note_devoir": [
+          "00",
+          "07"
+        ],
+        "Moyenne": 2.5
+      },
+      {
+        "Matiere": "Math",
+        "Examen": 14.0,
+        "Note_devoir": [
+          "11",
+          "13"
+        ],
+        "Moyenne": 13.333333333333334
+      }
+    ],
+    "moyenne_generale": 13.55
+  },
+  {
+    "code": "AMG015",
+    "numero": "SONA002",
+    "nom": "GAYE",
+    "prenom": "THIERNO",
+    "date_naissance": "14/02/1992",
+    "classe": "6emB",
+    "matieres": [
+      {
+        "Matiere": "Math",
+        "Examen": 5.0,
+        "Note_devoir": [
+          "04",
+          "03"
+        ],
+        "Moyenne": 4.5
+      },
+      {
+        "Matiere": "Francais",
+        "Examen": 14.0,
+        "Note_devoir": [
+          "15",
+          "16"
+        ],
+        "Moyenne": 14.5
+      },
+      {
+        "Matiere": "Anglais",
+        "Examen": 17.0,
+        "Note_devoir": [
+          "15",
+          "16"
+        ],
+        "Moyenne": 16.5
+      },
+      {
+        "Matiere": "PC",
+        "Examen": 7.0,
+        "Note_devoir": [
+          "04",
+          "03"
+        ],
+        "Moyenne": 5.833333333333333
+      },
+      {
+        "Matiere": "SVT",
+        "Examen": 10.0,
+        "Note_devoir": [
+          "12",
+          "09"
+        ],
+        "Moyenne": 10.166666666666666
+      },
+      {
+        "Matiere": "HG",
+        "Examen": 17.0,
+        "Note_devoir": [
+          "16",
+          "15"
+        ],
+        "Moyenne": 16.5
+      }
+    ],
+    "moyenne_generale": 11.33
+  },
+  {
+    "code": "AMG015",
+    "numero": "SONA003",
+    "nom": "DIOP",
+    "prenom": "YOUSSOU",
+    "date_naissance": "12/06/1994",
+    "classe": "5emA",
+    "matieres": [
+      {
+        "Matiere": "Math",
+        "Examen": 5.0,
+        "Note_devoir": [
+          "04",
+          "03"
+        ],
+        "Moyenne": 4.5
+      },
+      {
+        "Matiere": "Francais",
+        "Examen": 14.0,
+        "Note_devoir": [
+          "15",
+          "16"
+        ],
+        "Moyenne": 14.5
+      },
+      {
+        "Matiere": "Anglais",
+        "Examen": 17.0,
+        "Note_devoir": [
+          "15",
+          "16"
+        ],
+        "Moyenne": 16.5
+      },
+      {
+        "Matiere": "PC",
+        "Examen": 7.0,
+        "Note_devoir": [
+          "04",
+          "03"
+        ],
+        "Moyenne": 5.833333333333333
+      },
+      {
+        "Matiere": "SVT",
+        "Examen": 10.0,
+        "Note_devoir": [
+          "12",
+          "09"
+        ],
+        "Moyenne": 10.166666666666666
+      },
+      {
+        "Matiere": "HG",
+        "Examen": 17.0,
+        "Note_devoir": [
+          "16",
+          "15"
+        ],
+        "Moyenne": 16.5
+      }
+    ],
+    "moyenne_generale": 11.33
+  },
+  {
+    "code": "AMG015",
+    "numero": "SONA004",
+    "nom": "WAGNE",
+    "prenom": "PETIT",
+    "date_naissance": "12/07/1995",
+    "classe": "5emB",
+    "matieres": [
+      {
+        "Matiere": "Math",
+        "Examen": 5.0,
+        "Note_devoir": [
+          "04",
+          "03"
+        ],
+        "Moyenne": 4.5
+      },
+      {
+        "Matiere": "Francais",
+        "Examen": 14.0,
+        "Note_devoir": [
+          "15",
+          "16"
+        ],
+        "Moyenne": 14.5
+      },
+      {
+        "Matiere": "Anglais",
+        "Examen": 17.0,
+        "Note_devoir": [
+          "15",
+          "16"
+        ],
+        "Moyenne": 16.5
+      },
+      {
+        "Matiere": "PC",
+        "Examen": 7.0,
+        "Note_devoir": [
+          "04",
+          "03"
+        ],
+        "Moyenne": 5.833333333333333
+      },
+      {
+        "Matiere": "SVT",
+        "Examen": 10.0,
+        "Note_devoir": [
+          "12",
+          "09"
+        ],
+        "Moyenne": 10.166666666666666
+      },
+      {
+        "Matiere": "HG",
+        "Examen": 17.0,
+        "Note_devoir": [
+          "16",
+          "15"
+        ],
+        "Moyenne": 16.5
+      }
+    ],
+    "moyenne_generale": 11.33
+  },
+  {
+    "code": "AMG015",
+    "numero": "SONA005",
+    "nom": "CISSE",
+    "prenom": "GALAYE",
+    "date_naissance": "04/03/1995",
+    "classe": "4emA",
+    "matieres": [
+      {
+        "Matiere": "Math",
+        "Examen": 5.0,
+        "Note_devoir": [
+          "04",
+          "03"
+        ],
+        "Moyenne": 4.5
+      },
+      {
+        "Matiere": "Francais",
+        "Examen": 14.0,
+        "Note_devoir": [
+          "15",
+          "16"
+        ],
+        "Moyenne": 14.5
+      },
+      {
+        "Matiere": "Anglais",
+        "Examen": 17.0,
+        "Note_devoir": [
+          "15",
+          "16"
+        ],
+        "Moyenne": 16.5
+      },
+      {
+        "Matiere": "PC",
+        "Examen": 7.0,
+        "Note_devoir": [
+          "04",
+          "03"
+        ],
+        "Moyenne": 5.833333333333333
+      },
+      {
+        "Matiere": "SVT",
+        "Examen": 10.0,
+        "Note_devoir": [
+          "12",
+          "09"
+        ],
+        "Moyenne": 10.166666666666666
+      },
+      {
+        "Matiere": "HG",
+        "Examen": 17.0,
+        "Note_devoir": [
+          "16",
+          "15"
+        ],
+        "Moyenne": 16.5
+      }
+    ],
+    "moyenne_generale": 11.33
+  },
+  {
+    "code": "AMG015",
+    "numero": "SONA006",
+    "nom": "GOMIS",
+    "prenom": "PATA",
+    "date_naissance": "01/06/1997",
+    "classe": "4emB",
+    "matieres": [
+      {
+        "Matiere": "Math",
+        "Examen": 5.0,
+        "Note_devoir": [
+          "04",
+          "03"
+        ],
+        "Moyenne": 4.5
+      },
+      {
+        "Matiere": "Francais",
+        "Examen": 14.0,
+        "Note_devoir": [
+          "15",
+          "16"
+        ],
+        "Moyenne": 14.5
+      },
+      {
+        "Matiere": "Anglais",
+        "Examen": 17.0,
+        "Note_devoir": [
+          "15",
+          "16"
+        ],
+        "Moyenne": 16.5
+      },
+      {
+        "Matiere": "PC",
+        "Examen": 7.0,
+        "Note_devoir": [
+          "04",
+          "03"
+        ],
+        "Moyenne": 5.833333333333333
+      },
+      {
+        "Matiere": "SVT",
+        "Examen": 10.0,
+        "Note_devoir": [
+          "12",
+          "09"
+        ],
+        "Moyenne": 10.166666666666666
+      },
+      {
+        "Matiere": "HG",
+        "Examen": 17.0,
+        "Note_devoir": [
+          "16",
+          "15"
+        ],
+        "Moyenne": 16.5
+      }
+    ],
+    "moyenne_generale": 11.33
+  },
+  {
+    "code": "AMG015",
+    "numero": "SONA007",
+    "nom": "SANE",
+    "prenom": "BALLA",
+    "date_naissance": "09/09/1999",
+    "classe": "3emA",
+    "matieres": [
+      {
+        "Matiere": "Math",
+        "Examen": 5.0,
+        "Note_devoir": [
+          "04",
+          "03"
+        ],
+        "Moyenne": 4.5
+      },
+      {
+        "Matiere": "Francais",
+        "Examen": 14.0,
+        "Note_devoir": [
+          "15",
+          "16"
+        ],
+        "Moyenne": 14.5
+      },
+      {
+        "Matiere": "Anglais",
+        "Examen": 17.0,
+        "Note_devoir": [
+          "15",
+          "16"
+        ],
+        "Moyenne": 16.5
+      },
+      {
+        "Matiere": "PC",
+        "Examen": 7.0,
+        "Note_devoir": [
+          "04",
+          "03"
+        ],
+        "Moyenne": 5.833333333333333
+      },
+      {
+        "Matiere": "SVT",
+        "Examen": 10.0,
+        "Note_devoir": [
+          "12",
+          "09"
+        ],
+        "Moyenne": 10.166666666666666
+      },
+      {
+        "Matiere": "HG",
+        "Examen": 17.0,
+        "Note_devoir": [
+          "16",
+          "15"
+        ],
+        "Moyenne": 16.5
+      }
+    ],
+    "moyenne_generale": 11.33
+  },
+  {
+    "code": "AMG015",
+    "numero": "SONA008",
+    "nom": "SAGNA",
+    "prenom": "SADIO",
+    "date_naissance": "06/06/1999",
+    "classe": "3emB",
+    "matieres": [
+      {
+        "Matiere": "Math",
+        "Examen": 5.0,
+        "Note_devoir": [
+          "04",
+          "03"
+        ],
+        "Moyenne": 4.5
+      },
+      {
+        "Matiere": "Francais",
+        "Examen": 14.0,
+        "Note_devoir": [
+          "15",
+          "16"
+        ],
+        "Moyenne": 14.5
+      },
+      {
+        "Matiere": "Anglais",
+        "Examen": 17.0,
+        "Note_devoir": [
+          "15",
+          "16"
+        ],
+        "Moyenne": 16.5
+      },
+      {
+        "Matiere": "PC",
+        "Examen": 7.0,
+        "Note_devoir": [
+          "04",
+          "03"
+        ],
+        "Moyenne": 5.833333333333333
+      },
+      {
+        "Matiere": "SVT",
+        "Examen": 10.0,
+        "Note_devoir": [
+          "12",
+          "09"
+        ],
+        "Moyenne": 10.166666666666666
+      },
+      {
+        "Matiere": "HG",
+        "Examen": 17.0,
+        "Note_devoir": [
+          "16",
+          "15"
+        ],
+        "Moyenne": 16.5
+      }
+    ],
+    "moyenne_generale": 11.33
+  },
+  {
+    "code": "AMG015",
+    "numero": "SONA009",
+    "nom": "NIANG",
+    "prenom": "MAREME",
+    "date_naissance": "12/12/1996",
+    "classe": "6emA",
+    "matieres": [
+      {
+        "Matiere": "Math",
+        "Examen": 5.0,
+        "Note_devoir": [
+          "04",
+          "03"
+        ],
+        "Moyenne": 4.5
+      },
+      {
+        "Matiere": "Francais",
+        "Examen": 14.0,
+        "Note_devoir": [
+          "15",
+          "16"
+        ],
+        "Moyenne": 14.5
+      },
+      {
+        "Matiere": "Anglais",
+        "Examen": 17.0,
+        "Note_devoir": [
+          "15",
+          "16"
+        ],
+        "Moyenne": 16.5
+      },
+      {
+        "Matiere": "PC",
+        "Examen": 7.0,
+        "Note_devoir": [
+          "04",
+          "03"
+        ],
+        "Moyenne": 5.833333333333333
+      },
+      {
+        "Matiere": "SVT",
+        "Examen": 10.0,
+        "Note_devoir": [
+          "12",
+          "09"
+        ],
+        "Moyenne": 10.166666666666666
+      },
+      {
+        "Matiere": "HG",
+        "Examen": 17.0,
+        "Note_devoir": [
+          "16",
+          "15"
+        ],
+        "Moyenne": 16.5
+      }
+    ],
+    "moyenne_generale": 11.33
+  },
+  {
+    "code": "ASK017",
+    "numero": "OKYLDC8",
+    "nom": "KANE",
+    "prenom": "Ousmane",
+    "date_naissance": "07/12/2007",
+    "classe": "4emA",
+    "matieres": [
+      {
+        "Matiere": "Math",
+        "Examen": 11.0,
+        "Note_devoir": [
+          "12",
+          "10"
+        ],
+        "Moyenne": 11.0
+      },
+      {
+        "Matiere": "SVT",
+        "Examen": 8.0,
+        "Note_devoir": [
+          "09",
+          "10"
+        ],
+        "Moyenne": 8.5
+      },
+      {
+        "Matiere": "PC",
+        "Examen": 10.0,
+        "Note_devoir": [
+          "06",
+          "10"
+        ],
+        "Moyenne": 9.333333333333334
+      },
+      {
+        "Matiere": "Français",
+        "Examen": 15.0,
+        "Note_devoir": [
+          "15",
+          "14"
+        ],
+        "Moyenne": 14.833333333333334
+      },
+      {
+        "Matiere": "Anglais",
+        "Examen": 19.0,
+        "Note_devoir": [
+          "17",
+          "16"
+        ],
+        "Moyenne": 18.166666666666668
+      }
+    ],
+    "moyenne_generale": 12.37
+  },
+  {
+    "code": "ASK017",
+    "numero": "DKBLMT7",
+    "nom": "KONATE",
+    "prenom": "Djiby",
+    "date_naissance": "09/06/2010",
+    "classe": "6emB",
+    "matieres": [
+      {
+        "Matiere": "Math",
+        "Examen": 15.0,
+        "Note_devoir": [
+          "17"
+        ],
+        "Moyenne": 15.666666666666666
+      },
+      {
+        "Matiere": "HG",
+        "Examen": 14.0,
+        "Note_devoir": [
+          "15",
+          "10"
+        ],
+        "Moyenne": 13.5
+      },
+      {
+        "Matiere": "SVT",
+        "Examen": 12.0,
+        "Note_devoir": [
+          "14",
+          "15"
+        ],
+        "Moyenne": 12.833333333333334
+      },
+      {
+        "Matiere": "Français",
+        "Examen": 15.0,
+        "Note_devoir": [
+          "14"
+        ],
+        "Moyenne": 14.666666666666666
+      },
+      {
+        "Matiere": "Anglais",
+        "Examen": 17.0,
+        "Note_devoir": [
+          "19"
+        ],
+        "Moyenne": 17.666666666666668
+      }
+    ],
+    "moyenne_generale": 14.87
+  },
+  {
+    "code": "ASK017",
+    "numero": "CMGBDK9",
+    "nom": "MENDY",
+    "prenom": "Christelle",
+    "date_naissance": "11/10/2006",
+    "classe": "3emB",
+    "matieres": [
+      {
+        "Matiere": "Math",
+        "Examen": 16.0,
+        "Note_devoir": [
+          "14",
+          "18"
+        ],
+        "Moyenne": 16.0
+      },
+      {
+        "Matiere": "PC",
+        "Examen": 16.0,
+        "Note_devoir": [
+          "17"
+        ],
+        "Moyenne": 16.333333333333332
+      },
+      {
+        "Matiere": "SVT",
+        "Examen": 19.0,
+        "Note_devoir": [
+          "15"
+        ],
+        "Moyenne": 17.666666666666668
+      },
+      {
+        "Matiere": "Français",
+        "Examen": 10.0,
+        "Note_devoir": [
+          "11",
+          "09"
+        ],
+        "Moyenne": 10.0
+      },
+      {
+        "Matiere": "HG",
+        "Examen": 12.0,
+        "Note_devoir": [
+          "08",
+          "05"
+        ],
+        "Moyenne": 10.166666666666666
+      },
+      {
+        "Matiere": "Anglais",
+        "Examen": 15.0,
+        "Note_devoir": [
+          "13"
+        ],
+        "Moyenne": 14.333333333333334
+      }
+    ],
+    "moyenne_generale": 14.08
+  },
+  {
+    "code": "ASK017",
+    "numero": "YOSADK1",
+    "nom": "OUEDRAOGO",
+    "prenom": "Yankoba",
+    "date_naissance": "15/02/2009",
+    "classe": "5emA",
+    "matieres": [
+      {
+        "Matiere": "Math",
+        "Examen": 15.0,
+        "Note_devoir": [
+          "10"
+        ],
+        "Moyenne": 13.333333333333334
+      },
+      {
+        "Matiere": "SVT",
+        "Examen": 14.0,
+        "Note_devoir": [
+          "12",
+          "11"
+        ],
+        "Moyenne": 13.166666666666666
+      },
+      {
+        "Matiere": "HG",
+        "Examen": 15.0,
+        "Note_devoir": [
+          "13",
+          "10"
+        ],
+        "Moyenne": 13.833333333333334
+      },
+      {
+        "Matiere": "Anglais",
+        "Examen": 17.0,
+        "Note_devoir": [
+          "12"
+        ],
+        "Moyenne": 15.333333333333334
+      },
+      {
+        "Matiere": "Français",
+        "Examen": 16.0,
+        "Note_devoir": [
+          "18",
+          "14"
+        ],
+        "Moyenne": 16.0
+      }
+    ],
+    "moyenne_generale": 14.33
+  },
+  {
+    "code": "ASK017",
+    "numero": "SFSADK2",
+    "nom": "FALL",
+    "prenom": "Salimata",
+    "date_naissance": "02/08/2010",
+    "classe": "6emA",
+    "matieres": [
+      {
+        "Matiere": "Math",
+        "Examen": 9.0,
+        "Note_devoir": [
+          "13"
+        ],
+        "Moyenne": 10.333333333333334
+      },
+      {
+        "Matiere": "SVT",
+        "Examen": 10.0,
+        "Note_devoir": [
+          "12",
+          "16"
+        ],
+        "Moyenne": 11.333333333333334
+      },
+      {
+        "Matiere": "HG",
+        "Examen": 15.0,
+        "Note_devoir": [
+          "17",
+          "14"
+        ],
+        "Moyenne": 15.166666666666666
+      },
+      {
+        "Matiere": "Anglais",
+        "Examen": 17.0,
+        "Note_devoir": [
+          "18"
+        ],
+        "Moyenne": 17.333333333333332
+      },
+      {
+        "Matiere": "Français",
+        "Examen": 17.0,
+        "Note_devoir": [
+          "18",
+          "15"
+        ],
+        "Moyenne": 16.833333333333332
+      }
+    ],
+    "moyenne_generale": 14.2
+  },
+  {
+    "code": "ASK017",
+    "numero": "MDMTDK9",
+    "nom": "DIOP",
+    "prenom": "Mamy",
+    "date_naissance": "25/09/2005",
+    "classe": "3emA",
+    "matieres": [
+      {
+        "Matiere": "Math",
+        "Examen": 11.0,
+        "Note_devoir": [
+          "09",
+          "11",
+          "13"
+        ],
+        "Moyenne": 11.0
+      },
+      {
+        "Matiere": "PC",
+        "Examen": 10.0,
+        "Note_devoir": [
+          "13"
+        ],
+        "Moyenne": 11.0
+      },
+      {
+        "Matiere": "SVT",
+        "Examen": 12.0,
+        "Note_devoir": [
+          "10",
+          "15",
+          "14"
+        ],
+        "Moyenne": 12.333333333333334
+      },
+      {
+        "Matiere": "Anglais",
+        "Examen": 16.0,
+        "Note_devoir": [
+          "12"
+        ],
+        "Moyenne": 14.666666666666666
+      },
+      {
+        "Matiere": "Français",
+        "Examen": 11.0,
+        "Note_devoir": [
+          "11",
+          "13"
+        ],
+        "Moyenne": 11.333333333333334
+      }
+    ],
+    "moyenne_generale": 12.07
+  },
+  {
+    "code": "ASK017",
+    "numero": "MTBFCA2",
+    "nom": "TAPSOBA",
+    "prenom": "Mounkoudy",
+    "date_naissance": "08/12/2008",
+    "classe": "4emB",
+    "matieres": [
+      {
+        "Matiere": "Anglais",
+        "Examen": 10.0,
+        "Note_devoir": [
+          "12",
+          "08"
+        ],
+        "Moyenne": 10.0
+      },
+      {
+        "Matiere": "Math",
+        "Examen": 20.0,
+        "Note_devoir": [
+          "15",
+          "18"
+        ],
+        "Moyenne": 18.833333333333332
+      },
+      {
+        "Matiere": "PC",
+        "Examen": 16.0,
+        "Note_devoir": [
+          "10",
+          "17"
+        ],
+        "Moyenne": 15.166666666666666
+      },
+      {
+        "Matiere": "SVT",
+        "Examen": 17.0,
+        "Note_devoir": [
+          "19",
+          "15"
+        ],
+        "Moyenne": 17.0
+      },
+      {
+        "Matiere": "HG",
+        "Examen": 10.0,
+        "Note_devoir": [
+          "11",
+          "14"
+        ],
+        "Moyenne": 10.833333333333334
+      },
+      {
+        "Matiere": "Français",
+        "Examen": 11.0,
+        "Note_devoir": [
+          "06",
+          "09"
+        ],
+        "Moyenne": 9.833333333333334
+      }
+    ],
+    "moyenne_generale": 13.61
+  },
+  {
+    "code": "ASK017",
+    "numero": "DDPADK7",
+    "nom": "DIA",
+    "prenom": "Dieynaba",
+    "date_naissance": "01/05/2008",
+    "classe": "4emB",
+    "matieres": [
+      {
+        "Matiere": "Math",
+        "Examen": 9.0,
+        "Note_devoir": [
+          "10",
+          "10"
+        ],
+        "Moyenne": 9.333333333333334
+      },
+      {
+        "Matiere": "PC",
+        "Examen": 12.0,
+        "Note_devoir": [
+          "12",
+          "10"
+        ],
+        "Moyenne": 11.666666666666666
+      },
+      {
+        "Matiere": "SVT",
+        "Examen": 13.0,
+        "Note_devoir": [
+          "05",
+          "10"
+        ],
+        "Moyenne": 11.166666666666666
+      },
+      {
+        "Matiere": "Français",
+        "Examen": 14.0,
+        "Note_devoir": [
+          "12",
+          "16"
+        ],
+        "Moyenne": 14.0
+      },
+      {
+        "Matiere": "Anglais",
+        "Examen": 19.0,
+        "Note_devoir": [
+          "14",
+          "16"
+        ],
+        "Moyenne": 17.666666666666668
+      }
+    ],
+    "moyenne_generale": 12.77
+  },
+  {
+    "code": "ASK017",
+    "numero": "ADBMML5",
+    "nom": "DIOGOSOUMA",
+    "prenom": "Aliou",
+    "date_naissance": "03/10/2009",
+    "classe": "5emB",
+    "matieres": [
+      {
+        "Matiere": "Français",
+        "Examen": 12.0,
+        "Note_devoir": [
+          "15"
+        ],
+        "Moyenne": 13.0
+      },
+      {
+        "Matiere": "Anglais",
+        "Examen": 16.0,
+        "Note_devoir": [
+          "16",
+          "10"
+        ],
+        "Moyenne": 15.0
+      },
+      {
+        "Matiere": "HG",
+        "Examen": 18.0,
+        "Note_devoir": [
+          "12"
+        ],
+        "Moyenne": 16.0
+      },
+      {
+        "Matiere": "SVT",
+        "Examen": 15.0,
+        "Note_devoir": [
+          "17"
+        ],
+        "Moyenne": 15.666666666666666
+      },
+      {
+        "Matiere": "Math",
+        "Examen": 18.0,
+        "Note_devoir": [
+          "15",
+          "13"
+        ],
+        "Moyenne": 16.666666666666668
+      }
+    ],
+    "moyenne_generale": 15.27
+  },
+  {
+    "code": "ASK017",
+    "numero": "ABHLMY1",
+    "nom": "BAOBEY",
+    "prenom": "Angelline",
+    "date_naissance": "18/03/2006",
+    "classe": "3emA",
+    "matieres": [
+      {
+        "Matiere": "SVT",
+        "Examen": 17.0,
+        "Note_devoir": [
+          "16",
+          "10"
+        ],
+        "Moyenne": 15.666666666666666
+      },
+      {
+        "Matiere": "Math",
+        "Examen": 19.0,
+        "Note_devoir": [
+          "18",
+          "15"
+        ],
+        "Moyenne": 18.166666666666668
+      },
+      {
+        "Matiere": "PC",
+        "Examen": 17.0,
+        "Note_devoir": [
+          "17",
+          "12"
+        ],
+        "Moyenne": 16.166666666666668
+      },
+      {
+        "Matiere": "Français",
+        "Examen": 16.0,
+        "Note_devoir": [
+          "15",
+          "13"
+        ],
+        "Moyenne": 15.333333333333334
+      },
+      {
+        "Matiere": "HG",
+        "Examen": 15.0,
+        "Note_devoir": [
+          "12",
+          "10"
+        ],
+        "Moyenne": 13.666666666666666
+      },
+      {
+        "Matiere": "Anglais",
+        "Examen": 15.0,
+        "Note_devoir": [
+          "14",
+          "18"
+        ],
+        "Moyenne": 15.333333333333334
+      }
+    ],
+    "moyenne_generale": 15.72
+  },
+  {
+    "code": "BAD008",
+    "numero": "AF32IBC",
+    "nom": "FALL",
+    "prenom": "OUSSEYOU",
+    "date_naissance": "03/07/2000",
+    "classe": "3emB",
+    "matieres": [
+      {
+        "Matiere": "Math",
+        "Examen": 16.0,
+        "Note_devoir": [
+          "13",
+          "15"
+        ],
+        "Moyenne": 15.333333333333334
+      },
+      {
+        "Matiere": "Francais",
+        "Examen": 13.0,
+        "Note_devoir": [
+          "10",
+          "14"
+        ],
+        "Moyenne": 12.666666666666666
+      },
+      {
+        "Matiere": "Anglais",
+        "Examen": 11.0,
+        "Note_devoir": [
+          "12",
+          "9",
+          "15"
+        ],
+        "Moyenne": 11.333333333333334
+      },
+      {
+        "Matiere": "PC",
+        "Examen": 10.0,
+        "Note_devoir": [
+          "13"
+        ],
+        "Moyenne": 11.0
+      },
+      {
+        "Matiere": "SVT",
+        "Examen": 13.0,
+        "Note_devoir": [
+          "14",
+          "9",
+          "12"
+        ],
+        "Moyenne": 12.555555555555555
+      },
+      {
+        "Matiere": "HG",
+        "Examen": 15.0,
+        "Note_devoir": [
+          "13"
+        ],
+        "Moyenne": 14.333333333333334
+      }
+    ],
+    "moyenne_generale": 12.87
+  },
+  {
+    "code": "BAD008",
+    "numero": "M60GRTL",
+    "nom": "TINE",
+    "prenom": "SOKHNA",
+    "date_naissance": "25/02/2005",
+    "classe": "4emA",
+    "matieres": [
+      {
+        "Matiere": "Math",
+        "Examen": 10.0,
+        "Note_devoir": [
+          "8",
+          "13"
+        ],
+        "Moyenne": 10.166666666666666
+      },
+      {
+        "Matiere": "Francais",
+        "Examen": 13.0,
+        "Note_devoir": [
+          "10",
+          "10"
+        ],
+        "Moyenne": 12.0
+      },
+      {
+        "Matiere": "Anglais",
+        "Examen": 7.0,
+        "Note_devoir": [
+          "10",
+          "11",
+          "9"
+        ],
+        "Moyenne": 8.0
+      },
+      {
+        "Matiere": "PC",
+        "Examen": 8.0,
+        "Note_devoir": [
+          "10"
+        ],
+        "Moyenne": 8.666666666666666
+      },
+      {
+        "Matiere": "SVT",
+        "Examen": 13.0,
+        "Note_devoir": [
+          "11",
+          "9",
+          "10"
+        ],
+        "Moyenne": 12.0
+      },
+      {
+        "Matiere": "HG",
+        "Examen": 10.0,
+        "Note_devoir": [
+          "12"
+        ],
+        "Moyenne": 10.666666666666666
+      }
+    ],
+    "moyenne_generale": 10.25
+  },
+  {
+    "code": "BAD008",
+    "numero": "QNXKW09",
+    "nom": "SINE",
+    "prenom": "MARIEME",
+    "date_naissance": "29/08/2008",
+    "classe": "5emB",
+    "matieres": [
+      {
+        "Matiere": "Math",
+        "Examen": 9.0,
+        "Note_devoir": [
+          "8",
+          "12"
+        ],
+        "Moyenne": 9.333333333333334
+      },
+      {
+        "Matiere": "Francais",
+        "Examen": 9.0,
+        "Note_devoir": [
+          "15",
+          "10"
+        ],
+        "Moyenne": 10.166666666666666
+      },
+      {
+        "Matiere": "Anglais",
+        "Examen": 7.0,
+        "Note_devoir": [
+          "12",
+          "9",
+          "12"
+        ],
+        "Moyenne": 8.333333333333334
+      },
+      {
+        "Matiere": "PC",
+        "Examen": 12.0,
+        "Note_devoir": [
+          "11"
+        ],
+        "Moyenne": 11.666666666666666
+      },
+      {
+        "Matiere": "SVT",
+        "Examen": 9.0,
+        "Note_devoir": [
+          "8",
+          "11",
+          "10"
+        ],
+        "Moyenne": 9.222222222222221
+      },
+      {
+        "Matiere": "HG",
+        "Examen": 11.0,
+        "Note_devoir": [
+          "10"
+        ],
+        "Moyenne": 10.666666666666666
+      }
+    ],
+    "moyenne_generale": 9.9
+  },
+  {
+    "code": "BAD008",
+    "numero": "G2NXW1L",
+    "nom": "DIOUF",
+    "prenom": "MOUSTAPHA",
+    "date_naissance": "05/07/2001",
+    "classe": "4emB",
+    "matieres": [
+      {
+        "Matiere": "Math",
+        "Examen": 12.0,
+        "Note_devoir": [
+          "10",
+          "14"
+        ],
+        "Moyenne": 12.0
+      },
+      {
+        "Matiere": "Francais",
+        "Examen": 12.0,
+        "Note_devoir": [
+          "10",
+          "12"
+        ],
+        "Moyenne": 11.666666666666666
+      },
+      {
+        "Matiere": "Anglais",
+        "Examen": 11.0,
+        "Note_devoir": [
+          "9",
+          "10"
+        ],
+        "Moyenne": 10.5
+      },
+      {
+        "Matiere": "PC",
+        "Examen": 12.0,
+        "Note_devoir": [
+          "11"
+        ],
+        "Moyenne": 11.666666666666666
+      },
+      {
+        "Matiere": "SVT",
+        "Examen": 15.0,
+        "Note_devoir": [
+          "13",
+          "12"
+        ],
+        "Moyenne": 14.166666666666666
+      },
+      {
+        "Matiere": "HG",
+        "Examen": 10.0,
+        "Note_devoir": [
+          "15"
+        ],
+        "Moyenne": 11.666666666666666
+      }
+    ],
+    "moyenne_generale": 11.94
+  },
+  {
+    "code": "BAD008",
+    "numero": "WYI96BT",
+    "nom": "DIALLO",
+    "prenom": "SEYNABOU",
+    "date_naissance": "16/02/2003",
+    "classe": "5emB",
+    "matieres": [
+      {
+        "Matiere": "Math",
+        "Examen": 9.0,
+        "Note_devoir": [
+          "8",
+          "11"
+        ],
+        "Moyenne": 9.166666666666666
+      },
+      {
+        "Matiere": "Francais",
+        "Examen": 13.0,
+        "Note_devoir": [
+          "12",
+          "14"
+        ],
+        "Moyenne": 13.0
+      },
+      {
+        "Matiere": "Anglais",
+        "Examen": 11.0,
+        "Note_devoir": [
+          "12",
+          "9"
+        ],
+        "Moyenne": 10.833333333333334
+      },
+      {
+        "Matiere": "PC",
+        "Examen": 12.0,
+        "Note_devoir": [
+          "16"
+        ],
+        "Moyenne": 13.333333333333334
+      },
+      {
+        "Matiere": "SVT",
+        "Examen": 14.0,
+        "Note_devoir": [
+          "14",
+          "9",
+          "11"
+        ],
+        "Moyenne": 13.111111111111112
+      },
+      {
+        "Matiere": "HG",
+        "Examen": 14.0,
+        "Note_devoir": [
+          "12"
+        ],
+        "Moyenne": 13.333333333333334
+      }
+    ],
+    "moyenne_generale": 12.13
+  },
+  {
+    "code": "BAD008",
+    "numero": "FRTX54U",
+    "nom": "NDIAYE",
+    "prenom": "FATOU",
+    "date_naissance": "22/07/2005",
+    "classe": "4emA",
+    "matieres": [
+      {
+        "Matiere": "Math",
+        "Examen": 10.0,
+        "Note_devoir": [
+          "12",
+          "7"
+        ],
+        "Moyenne": 9.833333333333334
+      },
+      {
+        "Matiere": "Francais",
+        "Examen": 9.0,
+        "Note_devoir": [
+          "13",
+          "14"
+        ],
+        "Moyenne": 10.5
+      },
+      {
+        "Matiere": "Anglais",
+        "Examen": 12.0,
+        "Note_devoir": [
+          "9",
+          "11"
+        ],
+        "Moyenne": 11.333333333333334
+      },
+      {
+        "Matiere": "PC",
+        "Examen": 12.0,
+        "Note_devoir": [
+          "15"
+        ],
+        "Moyenne": 13.0
+      },
+      {
+        "Matiere": "SVT",
+        "Examen": 13.0,
+        "Note_devoir": [
+          "11",
+          "10",
+          "12"
+        ],
+        "Moyenne": 12.333333333333334
+      },
+      {
+        "Matiere": "HG",
+        "Examen": 14.0,
+        "Note_devoir": [
+          "10"
+        ],
+        "Moyenne": 12.666666666666666
+      }
+    ],
+    "moyenne_generale": 11.61
+  },
+  {
+    "code": "BAD008",
+    "numero": "LJQC67L",
+    "nom": "WADE",
+    "prenom": "ASTOU",
+    "date_naissance": "12/12/2007",
+    "classe": "3emB",
+    "matieres": [
+      {
+        "Matiere": "Math",
+        "Examen": 16.0,
+        "Note_devoir": [
+          "13",
+          "15"
+        ],
+        "Moyenne": 15.333333333333334
+      },
+      {
+        "Matiere": "Francais",
+        "Examen": 13.0,
+        "Note_devoir": [
+          "10",
+          "14"
+        ],
+        "Moyenne": 12.666666666666666
+      },
+      {
+        "Matiere": "Anglais",
+        "Examen": 11.0,
+        "Note_devoir": [
+          "12",
+          "9",
+          "19"
+        ],
+        "Moyenne": 11.777777777777779
+      },
+      {
+        "Matiere": "PC",
+        "Examen": 10.0,
+        "Note_devoir": [
+          "13"
+        ],
+        "Moyenne": 11.0
+      },
+      {
+        "Matiere": "SVT",
+        "Examen": 13.0,
+        "Note_devoir": [
+          "14",
+          "9",
+          "12"
+        ],
+        "Moyenne": 12.555555555555555
+      },
+      {
+        "Matiere": "HG",
+        "Examen": 12.0,
+        "Note_devoir": [
+          "11"
+        ],
+        "Moyenne": 11.666666666666666
+      }
+    ],
+    "moyenne_generale": 12.5
+  }
+]

@@ -1,0 +1,156 @@
+!<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gestion des Etudiants</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- ═══════════════════════════════════════════════ -->
+    <!-- HEADER                                          -->
+    <!-- ═══════════════════════════════════════════════ -->
+    <header>
+        <h1>Gestion des Etudiants</h1>
+        <button id="btnAjouter">+ Ajouter un étudiant</button>
+    </header>
+
+    <!-- ═══════════════════════════════════════════════ -->
+    <!-- FILTRES                                         -->
+    <!-- ═══════════════════════════════════════════════ -->
+    <section id="filtres">
+
+        <input
+            type="text"
+            id="recherche"
+            placeholder="Rechercher par nom, prénom, numéro..."
+        />
+
+        <select id="filtreClasse">
+            <option value="">Toutes les classes</option>
+            <option value="6emA">6emA</option>
+            <option value="6emB">6emB</option>
+            <option value="5emA">5emA</option>
+            <option value="5emB">5emB</option>
+            <option value="4emA">4emA</option>
+            <option value="4emB">4emB</option>
+            <option value="3emA">3emA</option>
+            <option value="3emB">3emB</option>
+        </select>
+
+        <select id="filtreSource">
+            <option value="">Toutes les sources</option>
+            <option value="DB">DB</option>
+            <option value="JSON">JSON</option>
+        </select>
+
+        <button id="btnFiltrer">Filtrer</button>
+        <button id="btnReset">Réinitialiser</button>
+
+    </section>
+
+    <!-- ═══════════════════════════════════════════════ -->
+    <!-- ACTIONS                                         -->
+    <!-- ═══════════════════════════════════════════════ -->
+    <section id="actions">
+        <button id="btnImporter" disabled>
+            Importer vers la base
+        </button>
+        <span id="nbCoches">0 ligne(s) cochée(s)</span>
+    </section>
+
+    <section id="tableauSection">
+        <table id="tableau">
+            <thead>
+                <tr>
+                    <th><input type="checkbox" id="cocheTout" /></th>
+                    <th>Code</th>
+                    <th>Numéro</th>
+                    <th>Nom</th>
+                    <th>Prénom</th>
+                    <th>Classe</th>
+                    <th>Moyenne</th>
+                    <th>Source</th>
+                    <th>Actions</th>
+                </tr>
+            </thead>
+            <tbody id="tbody">
+                <!-- rempli par JavaScript -->
+            </tbody>
+        </table>
+    </section>
+
+    <!-- PAGINATION                                      -->
+ 
+    <section id="pagination">
+        <button id="btnPrev">Précédent</button>
+        <span id="infoPagination">Page 1 / 1</span>
+        <button id="btnNext">Suivant</button>
+        <select id="limitSelect">
+            <option value="5">5 par page</option>
+            <option value="10">10 par page</option>
+            <option value="20">20 par page</option>
+        </select>
+    </section>
+
+
+    <!-- ═══════════════════════════════════════════════ -->
+    <!-- MODAL AJOUT                                     -->
+    <!-- ═══════════════════════════════════════════════ -->
+    <div id="modalAjout" class="modal hidden">
+        <div class="modal-contenu">
+            <h2>Ajouter un étudiant</h2>
+
+            <input type="text" id="addCode"     placeholder="Code" />
+            <input type="text" id="addNumero"   placeholder="Numéro" />
+            <input type="text" id="addNom"      placeholder="Nom" />
+            <input type="text" id="addPrenom"   placeholder="Prénom" />
+            <input type="text" id="addDate"     placeholder="Date naissance (jj/mm/aaaa)" />
+            <input type="text" id="addClasse"   placeholder="Classe (ex: 6emA)" />
+
+            <h3>Matières</h3>
+            <div id="matieresContainer"></div>
+            <button id="btnAjouterMatiere">+ Ajouter une matière</button>
+
+            <div class="modal-boutons">
+                <button id="btnSauvegarder">Sauvegarder</button>
+                <button id="btnAnnuler">Annuler</button>
+            </div>
+        </div>
+    </div>
+
+
+    <!-- ═══════════════════════════════════════════════════ -->
+    <!-- MODAL MODIFICATION                                  -->
+    <!-- ═══════════════════════════════════════════════════ -->
+    <div id="modalModif" class="modal hidden">
+        <div class="modal-contenu">
+            <h2>Modifier un étudiant</h2>
+
+            <!-- champ caché pour garder le numéro -->
+            <input type="hidden" id="modifNumero" />
+
+            <input type="text" id="modifCode"    placeholder="Code" />
+            <input type="text" id="modifNom"     placeholder="Nom" />
+            <input type="text" id="modifPrenom"  placeholder="Prénom" />
+            <input type="text" id="modifDate"    placeholder="Date naissance (jj/mm/aaaa)" />
+            <input type="text" id="modifClasse"  placeholder="Classe (ex: 6emA)" />
+
+            <div class="modal-boutons">
+                <button id="btnSauvegarderModif">Sauvegarder</button>
+                <button id="btnAnnulerModif">Annuler</button>
+            </div>
+        </div>
+    </div>
+
+
+
+    <!-- ═══════════════════════════════════════════════ -->
+    <!-- OVERLAY                                         -->
+    <!-- ═══════════════════════════════════════════════ -->
+    <div id="overlay" class="hidden"></div>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
